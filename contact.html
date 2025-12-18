@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Contact Us</title>
+  </head>
+
+  <body class="bg-slate-900 text-white">
+    <!-- NAVBAR -->
+    <nav
+      class="container bg-violet-500 mx-auto p-6 text-white font-sans text-xl font-semibold w-full text-shadow-lg/30"
+    >
+      <div class="flex item-center justify-between">
+        <div>
+          <h1 class="py-2 text-2xl">STAR CODING</h1>
+        </div>
+        <div class="hidden md:flex space-x-10">
+          <a href="index.html" class="py-2 hover:text-slate-300">Home</a>
+          <a href="All_Products.html" class="py-2 hover:text-slate-300"
+            >Prodects</a
+          >
+          <a href="contact.html" class="py-2 hover:text-slate-300">Contact Us</a>
+          <a href="About.html" class="py-2 hover:text-slate-300">About Us</a>
+          <a href="cart.html" class="py-2 hover:text-slate-300">Carts</a>
+          <a
+            href="login.html"
+            class="py-2 px-6 bg-white text-violet-500 rounded-full hover:text-violet-950"
+            >Login In</a
+          >
+        </div>
+        <button id="mobile-btn" class="md:hidden">
+          <i class="fa-sharp-duotone fa-solid fa-bars text-3xl"></i>
+        </button>
+      </div>
+      <div class="md:hidden">
+        <div
+          id="mobile-menu"
+          class="flex flex-col bg-violet-500 opacity-70 py-6 px-6 items-center font-bold w-full gap-6"
+        >
+          <a href="index.html">Home</a>
+          <a href="All_Products.html">Prodects</a>
+          <a href="contact.html">Contact Us</a>
+          <a href="About.html">About Us</a>
+          <a href="cart.html">Carts</a>
+          <a
+            href="login.html"
+            class="py-2 px-6 bg-white text-violet-500 rounded-full hover:text-violet-950"
+            >Login In</a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <!-- CONTACT SECTION -->
+    <section class="container mx-auto px-6 py-16">
+      <h2 class="text-4xl font-bold text-center">Contact Us</h2>
+      <p class="text-center mt-4 max-w-2xl mx-auto text-slate-300">
+        If you have any questions, feedback, or need support, feel free to reach
+        out. We're here to assist you anytime!
+      </p>
+
+      <div
+        class="mt-12 max-w-3xl mx-auto bg-slate-800 p-8 rounded-xl border border-slate-600 shadow-lg"
+      >
+        <form class="flex flex-col space-y-6">
+          <div>
+            <label class="block mb-2 text-lg font-semibold">Full Name</label>
+            <input
+              type="text"
+              class="w-full p-3 rounded-lg bg-slate-900 border border-slate-600 text-white focus:outline-none focus:border-violet-500"
+              placeholder="Enter your full name"
+            />
+          </div>
+
+          <div>
+            <label class="block mb-2 text-lg font-semibold"
+              >Email Address</label
+            >
+            <input
+              type="email"
+              class="w-full p-3 rounded-lg bg-slate-900 border border-slate-600 text-white focus:outline-none focus:border-violet-500"
+              placeholder="Enter your email address"
+            />
+          </div>
+
+          <div>
+            <label class="block mb-2 text-lg font-semibold">Subject</label>
+            <input
+              type="text"
+              class="w-full p-3 rounded-lg bg-slate-900 border border-slate-600 text-white focus:outline-none focus:border-violet-500"
+              placeholder="Enter your subject"
+            />
+          </div>
+
+          <div>
+            <label class="block mb-2 text-lg font-semibold">Message</label>
+            <textarea
+              rows="5"
+              class="w-full p-3 rounded-lg bg-slate-900 border border-slate-600 text-white focus:outline-none focus:border-violet-500"
+              placeholder="Type your message here..."
+            ></textarea>
+          </div>
+
+          <button
+            type="submit"
+            class="py-3 px-6 bg-violet-500 hover:bg-violet-700 rounded-full font-bold text-white text-lg transition"
+          >
+            Send Message
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer
+      class="container bg-violet-500 mx-auto p-6 font-sans text-lg font-semibold w-full"
+    >
+      <div class="justify-center text-center">
+        <h2>GREATED BY STAR CODING</h2>
+        <br />
+        <i
+          class="fa-brands fa-facebook-f cursor-pointer my-2 mx-4 hover:text-sky-500 text-3xl"
+        ></i>
+        <i
+          class="fa-brands fa-linkedin cursor-pointer my-2 mx-4 hover:text-gray-800 text-3xl"
+        ></i>
+        <i
+          class="fa-brands fa-whatsapp cursor-pointer my-2 mx-4 hover:text-green-500 text-3xl"
+        ></i>
+        <i
+          class="fa-brands fa-instagram cursor-pointer my-2 mx-4 hover:text-red-500 text-3xl"
+        ></i>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

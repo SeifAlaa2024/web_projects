@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>check_out  - STAR CODING </title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style>
+    #border:focus{
+   border: 2px sold  darkorchid;
+    }
+  </style>
+  </head>
+  <body class="bg-slate-900 flex items-center justify-center min-h-screen">
+    <div
+      class="bg-slate-800 w-full max-w-142 p-8 rounded-2xl shadow-lg border border-slate-600 h-auto"
+    >
+      <h1 class="text-2xl md:text-3xl font-bold text-center mb-14 text-white">
+        check_out
+      </h1>
+      <form class="flex flex-col space-y-8">
+        <input
+          type="text"
+          placeholder="Full Name"
+          class="p-3 rounded-lg bg-slate-900 border border-slate-700 text-white focus:outline-none focus:ring-2 focus:ring-violet-500"
+        />
+        <input
+          type="email"
+          placeholder="Email"
+          class="p-3 rounded-lg bg-slate-900 border border-slate-700 text-white focus:outline-none focus:ring-2 focus:ring-violet-500"
+        />
+        <input
+          type="tel"
+          placeholder="Phone_Number"
+          class="p-3 rounded-lg bg-slate-900 border border-slate-700 text-white focus:outline-none focus:ring-2 focus:ring-violet-500"
+        />
+      
+        <input
+          type="text"
+          placeholder="Address"
+          class="p-3 rounded-lg bg-slate-900 border border-slate-700 text-white focus:outline-none focus:ring-2 focus:ring-violet-500"
+        />
+      <div  id="border" class="p-3 rounded-lg bg-slate-900 border border-slate-700 text-amber-50 focus:outline-none focus:ring-2 focus:ring-violet-500"> 
+         <label for="payment">  Choose Payment_Way</label>
+        <select name="payment" id="payment">
+           
+            <option  style="color: black;"value="cod" selected>Cash on Delivery</option>
+            <option  style="color: black;"value="card">Credit / Debit Card</option>
+            <option  style="color: black;"value="Paypal" >Paypal</option>
+        </select></div>
+        <button
+          type="submit"
+          class="bg-violet-500 text-white py-3 rounded-lg font-semibold hover:bg-violet-700 transition duration-300"
+        >
+          BUY
+        </button>
+      </form>
+      <div class="mt-6 flex justify-end text-sm text-slate-300">
+       
+        <a href="#">Back to Carts</a>
+      </div>
+    </div>
+  </body>
+</html>
